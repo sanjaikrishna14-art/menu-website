@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Janani Delicacies - Menu and Hostel Delivery, MIT Manipal</title>
+  <meta name="description" content="Menu and call-to-order details for Janani Veg &amp; Non Veg Delicacies, 16th Block MIT, Manipal.">
+  <link rel="stylesheet" href="style.css">
+  <script src="menu.js" defer></script>
+</head>
+<body>
+
+  <header class="top">
+    <img src="logo.png" alt="Janani Veg and Non Veg Delicacies Pvt Ltd logo" class="logo">
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#order">How to order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hostel food, delivered to Block 16</h1>
+    <p>Browse the full menu, then call to place your order.</p>
+    <p id="status" class="status" aria-live="polite"></p>
+    <div class="callrow">
+      <a class="call" href="tel:+918951322645">Call 89513 22645</a>
+      <a class="call" href="tel:+918147992645">Call 81479 92645</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="menu">
+      <h2>Menu</h2>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search the menu, e.g. biriyani" aria-label="Search the menu">
+        <div class="filters" role="group" aria-label="Filter by type">
+          <button class="f on" data-m="all">All</button>
+          <button class="f" data-m="v">Veg</button>
+          <button class="f" data-m="n">Non-veg</button>
+        </div>
+        <div id="chips" class="chips"></div>
+      </div>
+      <div id="menu-list"></div>
+      <p id="empty" hidden>Nothing matches that. Try another word or clear the filter.</p>
+      <p class="fine">Prices are in rupees, as printed on the Janani menu. Fruits for shakes are seasonal. Arun ice creams are also available. Veg and non-veg tags are based on the item names; egg items are marked non-veg.</p>
+    </section>
+
+    <section id="order">
+      <h2>How to order</h2>
+      <ol class="steps">
+        <li><strong>Pick your food</strong> from the menu above.</li>
+        <li><strong>Call</strong> 89513 22645 or 81479 92645 and tell them what you want.</li>
+        <li><strong>Get it delivered</strong> to Block 16, MIT Manipal. Delivery costs &#8377;10.</li>
+      </ol>
+      <p class="fine">Orders are taken by phone call only. Delivery is available only to Block 16, MIT Manipal.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact and hours</h2>
+      <table class="info">
+        <tr><th>Address</th><td>16th Block MIT, Manipal</td></tr>
+        <tr><th>Phone</th><td><a href="tel:+918951322645">89513 22645</a>, <a href="tel:+918147992645">81479 92645</a></td></tr>
+        <tr><th>Delivery hours</th><td>12:00 noon to 3:00 PM, and 5:00 PM to 2:00 AM</td></tr>
+        <tr><th>Delivery charge</th><td>&#8377;10, Block 16 only</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Janani Veg &amp; Non Veg Delicacies Pvt Ltd, 16th Block MIT, Manipal</p>
+    <p class="fine">Student project: built by Sanjai Krishna for a college course, with the owner's permission. Menu details are from the printed Janani menu.</p>
+  </footer>
+
+  <div class="callbar">
+    <a href="tel:+918951322645">Call 89513 22645</a>
+    <a href="tel:+918147992645">Call 81479 92645</a>
+  </div>
+
+</body>
+</html>
